@@ -36,7 +36,6 @@ column name       | data type | details
 `id`              | integer   | not null, primary key
 `name`            | string    | not null
 `owner`           | integer   | not null, indexed, unique
-`email`           | string    | not null
 
 * index on owner, unique: true
 
