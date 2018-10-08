@@ -1,1 +1,1 @@
-Welcome to the fullstack wiki!
+Welcome to the Eris wiki!
