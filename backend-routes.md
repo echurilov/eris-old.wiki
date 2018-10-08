@@ -1,24 +1,35 @@
-## users
-* POST /api/users - sign up
+# HTML
 
-## session
-* POST /session - login
-* DELETE /session - logout
+## `GET /` `StaticPagesController#root`
 
-## servers
-* GET /servers - server index
-* POST /servers - create server
-* DELETE /:server - delete server
+# API Endpoints
 
-## channels
-* GET /:server/channels - channel index
-* POST /:server/channels - create channel
-* PATCH /:server/:channel - edit channel
-* DELETE /:server/:channel - delete channel
+## `users`
+* `POST /api/users` sign up
 
-## messages
+## `session`
+* `POST /api/session` login
+* `DELETE /api/session` logout
+
+## `servers`
+* `GET /api/servers` server index
+* `POST /api/servers` create server
+* `DELETE /api/:server` delete server
+
+## `channels`
+* `GET /api/:server/channels` channel index
+* `POST /api/:server/channels` create channel
+* `PATCH /api/:server/:channel` edit channel
+* `DELETE /api/:server/:channel` delete channel
+
+## `messages`
 (research websocket! backend route for messages may work differently with it!)
-* GET /:server/:channel/messages - messages index
-* POST /:server/:channel/messages - create message
-* PATCH /:server/:channel/:message - edit message
-* DELETE /:server/:channel/:message - delete message
+* `GET /api/:server/:channel/messages` messages index
+* `POST /api/:server/:channel/messages` create message
+* `GET /api/:server/:channel/:message` show message
+* `PATCH /api/:server/:channel/:message` edit message
+* `DELETE /api/:server/:channel/:message` delete message
+
+## `reacts` (stretchgoal)
+* `POST /api/:server/:channel/:message/reacts` add react
+* `DELETE /api/:server/:channel/:message/:reacts` remove react
