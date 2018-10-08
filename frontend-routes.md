@@ -1,15 +1,17 @@
-##/login
+## /login
 
-##/signup
+## /signup
 
-##/friends
+## /friends
 (will just display all users until friendship is implemented)
 
-##/:server/:channel
+## /:server/:channel
 
-###_members
+## partial views
+
+### _members
 will display users in channel
-###_servers
+### _servers
 index of servers user is a member of
-###_channels
+### _channels
 index of channels on the server being viewed
