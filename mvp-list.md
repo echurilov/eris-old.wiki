@@ -1,5 +1,5 @@
 # MVP List
-[To be named], a Discord clone, is a chat application that allows users to join servers and send messages to each other in channels on those servers
+Eris, a Discord clone, is a chat application that allows users to join servers and send messages to each other in channels on those servers
 
 ## Planned Features
 1. ### Hosting on Heroku
