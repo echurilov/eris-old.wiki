@@ -17,8 +17,8 @@
 * DELETE /:server/:channel - delete channel
 
 ## messages
+(research websocket! backend route for messages may work differently with it!)
 * GET /:server/:channel/messages - messages index
 * POST /:server/:channel/messages - create message
 * PATCH /:server/:channel/:message - edit message
 * DELETE /:server/:channel/:message - delete message
-(research websocket! backend route for messages may work differently with it!)
