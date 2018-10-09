@@ -22,7 +22,7 @@ Eris, a Discord clone, is a chat application that allows users to join servers a
     * [ ] Users can create channels
     * [ ] Users can rename channels
     * [ ] Users can delete channels
-1. ### Live Chat
+1. ### Live Chat (CRUD)
     * 2 days
     * [ ] Users can view messages in channels
     * [ ] Users can send messages
