@@ -211,11 +211,18 @@
       }
     },
   },
-  session: {
-  },
   errors: {
+    sessionErrors: ["Password does not match"],
+    userErrors:["Email is already registered"],
+    membershipErrors:["You are already a member of this server"],
+    serverErrors:["This field is required"],
+    channelErrors:["This field is required"],
+    messageErrors: ["Messages are limited to 2000 characters"],
   },
-  ui: {
+  session: { currentUserId: 2 },
+  ui: { 
+    loading: true/false,
+    modal: serverForm,
   },
 }
 ```
