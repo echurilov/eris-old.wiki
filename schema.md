@@ -105,7 +105,8 @@ column name        | data type | details
 `author_id`        | integer   | not null, indexed, unique
 `channel_id`       | integer   | not null, indexed, unique
 `content`          | string    | not null
-`timestamp`        | integer   | not null
+`created_at`       | datetime  | not null
+`updated_at`       | datetime  | not null
 
 * index on author_id, unique: true
 * index on channel_id, unique: true
