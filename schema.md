@@ -30,11 +30,11 @@ Necessary for basic functionality. Top priority.
 column name        | data type | details
 -------------------|-----------|-----------------------
 `id`               | integer   | not null, primary key
-`member`           | integer   | not null, indexed
-`server`           | integer   | not null, indexed
+`member_id`        | integer   | not null, indexed
+`server_id`        | integer   | not null, indexed
 
-* index on member
-* index on server
+* index on member_id
+* index on server_id
 
 belongs_to:
 * member
@@ -48,9 +48,9 @@ column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `name`            | string    | not null
-`owner`           | integer   | not null, indexed, unique
+`owner_id`        | integer   | not null, indexed, unique
 
-* index on owner, unique: true
+* index on owner_id, unique: true
 
 has_many:
 * memberships
@@ -65,9 +65,9 @@ column name        | data type | details
 -------------------|-----------|-----------------------
 `id`               | integer   | not null, primary key
 `name`             | string    | not null
-`server`           | integer   | not null, indexed, unique
+`server_id`        | integer   | not null, indexed, unique
 
-* index on server, unique: true
+* index on server_id, unique: true
 
 belongs_to:
 * server
@@ -84,9 +84,9 @@ column name        | data type | details
 -------------------|-----------|-----------------------
 `id`               | integer   | not null, primary key
 `name`             | string    | not null
-`category`         | integer   | not null, indexed, unique
+`category_id`      | integer   | not null, indexed, unique
 
-* index on category, unique: true
+* index on category_id, unique: true
 
 belongs_to:
 * category
@@ -102,13 +102,13 @@ Necessary for basic functionality. Top priority.
 column name        | data type | details
 -------------------|-----------|-----------------------
 `id`               | integer   | not null, primary key
-`author`           | integer   | not null, indexed, unique
-`channel`          | integer   | not null, indexed, unique
+`author_id`        | integer   | not null, indexed, unique
+`channel_id`       | integer   | not null, indexed, unique
 `content`          | string    | not null
 `timestamp`        | integer   | not null
 
-* index on author, unique: true
-* index on channel, unique: true
+* index on author_id, unique: true
+* index on channel_id, unique: true
 
 belongs_to:
 * author
@@ -126,12 +126,12 @@ Not necessary. Third-order priority; to implement if time permits.
 column name        | data type | details
 -------------------|-----------|-----------------------
 `id`               | integer   | not null, primary key
-`user`             | integer   | not null, indexed
-`message`          | integer   | not null, indexed
+`user_id`          | integer   | not null, indexed
+`message_id`       | integer   | not null, indexed
 `emoji`            | string    | not null
 
-* index on user
-* index on message
+* index on user_id
+* index on message_id
 
 belongs_to:
 * user
@@ -149,11 +149,11 @@ Not necessary. Third-order priority; to implement if time permits.
 column name        | data type | details
 -------------------|-----------|-----------------------
 `id`               | integer   | not null, primary key
-`user`             | integer   | not null, indexed
-`role`             | integer   | not null, indexed
+`user_id`          | integer   | not null, indexed
+`role_id`          | integer   | not null, indexed
 
-* index on user
-* index on role
+* index on user_id
+* index on role_id
 
 belongs_to:
 * user
@@ -167,10 +167,10 @@ Not necessary. Third-order priority; to implement if time permits.
 column name        | data type | details
 -------------------|-----------|-----------------------
 `id`               | integer   | not null, primary key
-`server`           | integer   | not null, indexed, unique
+`server_id`        | integer   | not null, indexed, unique
 `name`             | string    | not null
 
-* index on server, unique: true
+* index on server_id, unique: true
 
 belongs_to:
 * server
@@ -187,11 +187,11 @@ Not necessary. Third-order priority; to implement if time permits.
 column name        | data type | details
 -------------------|-----------|-----------------------
 `id`               | integer   | not null, primary key
-`user`             | integer   | not null, indexed
-`friend`           | integer   | not null, indexed
+`user_id`          | integer   | not null, indexed
+`friend_id`        | integer   | not null, indexed
 
-* index on user
-* index on friend
+* index on user_id
+* index on friend_id
 
 belongs_to:
 * user
