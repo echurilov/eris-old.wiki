@@ -12,6 +12,16 @@ column name       | data type | details
 * index on username, unique: true
 * index on session_token, unique: true
 
+has_many:
+* memberships
+* servers, through memberships
+* ownedServers
+* messages
+* reactions
+* reactedMessages, through reactions
+* assignments
+* roles, through assignments
+
 ---
 
 ## `memberships`
@@ -26,6 +36,9 @@ column name        | data type | details
 * index on member
 * index on server
 
+belongs_to:
+* member
+* server
 ---
 
 ## `servers`
@@ -38,6 +51,10 @@ column name       | data type | details
 `owner`           | integer   | not null, indexed, unique
 
 * index on owner, unique: true
+
+has_many:
+* memberships
+* members, through memberships
 
 ---
 
@@ -52,6 +69,12 @@ column name        | data type | details
 
 * index on server, unique: true
 
+belongs_to:
+* server
+
+has_many:
+* channels
+
 ---
 
 ## `channels`
@@ -64,6 +87,12 @@ column name        | data type | details
 `category`         | integer   | not null, indexed, unique
 
 * index on category, unique: true
+
+belongs_to:
+* category
+
+has_many:
+* messages
 
 ---
 
@@ -81,6 +110,14 @@ column name        | data type | details
 * index on author, unique: true
 * index on channel, unique: true
 
+belongs_to:
+* author
+* channel
+
+has_many:
+* reacts
+* reactors, through reacts
+
 ---
 
 ## `reacts`
@@ -96,6 +133,14 @@ column name        | data type | details
 * index on user
 * index on message
 
+belongs_to:
+* user
+* message
+
+has_many:
+* reacts
+* reactors, through reacts
+
 ---
 
 ## `assignments`
@@ -108,6 +153,11 @@ column name        | data type | details
 `role`             | integer   | not null, indexed
 
 * index on user
+* index on role
+
+belongs_to:
+* user
+* role
 
 ---
 
@@ -122,6 +172,13 @@ column name        | data type | details
 
 * index on server, unique: true
 
+belongs_to:
+* server
+
+has_many:
+* assignments
+* assignees, through assignments
+
 ---
 
 ## `friendships`
@@ -135,3 +192,7 @@ column name        | data type | details
 
 * index on user
 * index on friend
+
+belongs_to:
+* user
+* friend
