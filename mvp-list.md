@@ -15,6 +15,8 @@ Eris, a Discord clone, is a chat application that allows users to join servers a
   * __Create:__ Users can sign in
   * __Delete:__ Users can sign out
   * Users can use a demo login to try the site
+  * Logged in users cannot reach registration page
+  * Logged out users are redirected to registration page
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
