@@ -50,7 +50,7 @@ column name       | data type | details
 `name`            | string    | not null
 `owner_id`        | integer   | not null, indexed, unique
 
-* index on owner_id, unique: true
+* index on owner_id
 
 has_many:
 * memberships
